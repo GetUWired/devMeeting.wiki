@@ -1,10 +1,10 @@
 ### Text Editors
 * [VS Code](https://code.visualstudio.com/)
-  * Git History
-  * Git Lens
+  * [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
+  * [Git Lens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
 * [PHP Storm](https://www.jetbrains.com/phpstorm/download/)
-  * Git Tool Box
-  * Built in options
+  * [Git Tool Box](https://plugins.jetbrains.com/plugin/7499-gittoolbox)
+  * [Built in options](https://www.jetbrains.com/help/phpstorm/using-git-integration.html)
 
 ### Starting a new repo
 
