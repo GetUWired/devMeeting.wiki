@@ -8,7 +8,7 @@
 
 ### Starting a new repo
 
-1. Log in to the GUW accounting GitHub account. [Link](https://getuwiredinc.teamwork.com/#/notebooks/67876/)
+1. Log in to the GUW accounting GitHub account. [Creds](https://getuwiredinc.teamwork.com/#/notebooks/67876/)
 2. Click the "new" button to create a new repo.
 3. Name the repo
 4. Set it to private
