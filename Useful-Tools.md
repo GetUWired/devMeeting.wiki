@@ -43,3 +43,11 @@
 	"ignore": ["**/.vscode/**", "**/.git/**", "**/.DS_Store"]
 }
 ```
+
+### Wordpress Time Savers
+* Generating Meta boxes
+  * https://jeremyhixon.com/tool/wordpress-meta-box-generator/
+* Generating Custom Post Types
+  *https://generatewp.com/post-type/?clone=mayqjzb
+* Generating Taxonomies
+  * https://generatewp.com/taxonomy/
