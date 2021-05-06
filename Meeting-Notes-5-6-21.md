@@ -1,7 +1,7 @@
 # StoryAthlete
 ### Features
   * Ajax hot loading (navigation.js)
-  * Custom Columns (dash-sort.js)
+  * Custom Columns (display-assets-published.js)
   * Tagging (tags.js)
   * Custom Meta (storyathlete plugin - inc)
   * Dynamic Meta (storyathlete-iods-admin.js)
@@ -29,5 +29,6 @@
 
 ### External Libraries
   * List.js
+    * dash-sort.js
   * Sortable
   * Quill
