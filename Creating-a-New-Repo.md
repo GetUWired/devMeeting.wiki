@@ -6,8 +6,7 @@
   * [Git Tool Box](https://plugins.jetbrains.com/plugin/7499-gittoolbox)
   * [Built in options](https://www.jetbrains.com/help/phpstorm/using-git-integration.html)
 
-### Starting a new repo
-
+### Step 1: Create the Repo
 1. Log in to the GUW accounting GitHub account. [Creds](https://getuwiredinc.teamwork.com/#/notebooks/67876/)
 2. Click the "new" button to create a new repo.
 3. Name the repo
@@ -15,16 +14,20 @@
 5. Add a 'readme'
 6. Add a git ignore
     * Choose the applicable template.
-7. Once created
+
+### Step 2: Join the New Repo
+1. Once created
     * Go to settings
     * Manage Access
     * Add yourself and anyone else that will be working in the repo.
-8. Log out of the GUW Account
-9. Log in as your user
-10. Check your email for the repo request and accept
-11. Navigate to the newly created repo
-12. Click the button and copy the URL in the HTTPS tab.
-13. Clone the repo
+2. Log out of the GUW Account
+3. Log in as your user
+4. Check your email for the repo request and accept
+5. Navigate to the newly created repo
+
+### Step 3: Clone the Repo
+1. Click the button and copy the URL in the HTTPS tab.
+2. Clone the repo
     * **[Option 1]**
       * Open VS Code, from the start screen click "clone repository"
       * Paste your repo URL
