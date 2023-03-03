@@ -1,11 +1,3 @@
-### Text Editors
-* [VS Code](https://code.visualstudio.com/)
-  * [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
-  * [Git Lens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
-* [PHP Storm](https://www.jetbrains.com/phpstorm/download/)
-  * [Git Tool Box](https://plugins.jetbrains.com/plugin/7499-gittoolbox)
-  * [Built in options](https://www.jetbrains.com/help/phpstorm/using-git-integration.html)
-
 ### Step 1: Create the Repo
 1. Log in to the GUW accounting GitHub account. [Creds](https://getuwiredinc.teamwork.com/#/notebooks/67876/)
 2. Click the "new" button to create a new repo.
