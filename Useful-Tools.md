@@ -1,6 +1,11 @@
-### Text Editors
+### Text Editors (With GitTools)
 * [VS Code](https://code.visualstudio.com/)
+  * [Git History](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)
+  * [Git Lens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
 * [PHP Storm](https://www.jetbrains.com/phpstorm/download/)
+  * [Git Tool Box](https://plugins.jetbrains.com/plugin/7499-gittoolbox)
+  * [Built in options](https://www.jetbrains.com/help/phpstorm/using-git-integration.html)
+
 
 ### Editor Tools
 * [Emmet](https://devhints.io/emmet)
