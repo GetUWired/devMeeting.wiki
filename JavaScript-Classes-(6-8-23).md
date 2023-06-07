@@ -1,9 +1,14 @@
 - Constructor
 - Methods
   - Internal
+  - Static
   - Prototypal Inheritance
 - 'this'
   - in context
   - out of context
     - binding methods
     - arrow functions
+- Getters & Setters
+  - Getters
+  - Setters
+- Extending Classes
