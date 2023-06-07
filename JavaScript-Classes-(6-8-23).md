@@ -11,4 +11,5 @@
 - Getters & Setters
   - Getters
   - Setters
+- Static properties
 - Extending Classes
