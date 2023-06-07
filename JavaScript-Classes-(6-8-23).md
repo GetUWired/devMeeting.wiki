@@ -2,5 +2,8 @@
 - Methods
   - Internal
   - Prototypal Inheritance
-
-
+- 'this'
+ - in context
+ - out of context
+  - binding methods
+  - arrow functions
