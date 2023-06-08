@@ -1,4 +1,20 @@
 ## Getting Started
+Outside of null and undefined, almost everything in JavaScript can be considered or behave like an object. See some examples below.
+
+**Primitive Wrapper Objects:**
+JavaScript provides wrapper objects for primitive data types (string, number, boolean). These wrapper objects have built-in properties and methods that allow you to perform operations on primitive values as if they were objects.
+
+**Functions:**
+They can have properties and methods, and you can assign them to variables, pass them as arguments, and return them from other functions.
+
+**Arrays:**
+Arrays are specialized objects that hold an ordered collection of values and provide various methods for manipulating and iterating over those values.
+
+**Objects and Object Literals:**
+The built-in Object type serves as the base for all other objects. Objects can be created using object literals ({}) or through the new Object() constructor. They allow you to store and organize data using key-value pairs.
+
+**Custom Objects/Classes:**
+JavaScript classes allow for the implementation of object-oriented programming (OOP) concepts in JavaScript. They provide a way to define reusable blueprints for creating objects. 
 
 ### 1. Syntax:
 The syntax for creating a JavaScript class is straightforward.
