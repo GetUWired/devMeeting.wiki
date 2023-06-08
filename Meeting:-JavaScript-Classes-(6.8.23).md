@@ -174,16 +174,15 @@ class Dialog {
 		this.element.close();
 	}
 
-	closeListener() {
-		const myDialog = this.element;
-		myDialog.addEventListener('click', (event) => {
-			if (event.target.dataset.closed || event.target.dataset.close) {
-				if (event.target.dataset.staticclose) event.preventDefault();
-				this.clearContent();
-				this.hideDialog();
-			}
-		});
-	}
+        closeListener() {
+	  const myDialog = this.element;
+	  myDialog.addEventListener('click', (event) => {
+	    if (!event.target.dataset.close) return;
+	    if (event.target.dataset.staticclose) event.preventDefault();
+	    this.clearContent();
+	    this.hideDialog();
+	  });
+        }
 
 	clearContent() {
 		this.element.innerHTML = '';
