@@ -1,4 +1,6 @@
-1. Syntax:
+## Getting Started
+
+1. **Syntax:**
 The syntax for creating a JavaScript class is straightforward.
 ```
 class MyClass {
@@ -6,8 +8,10 @@ class MyClass {
 }
 ```
 
-2. Constructor:
+2. **Constructor:**
 The constructor is a special method within a class that gets executed when a new object is created from the class blueprint. It is used to initialize object properties.
+
+Inside the constructor of a class, 'this' is used to refer to the current instance being created. It allows you to assign values to instance variables.
 ```
 class MyClass {
   constructor(param1, param2) {
@@ -18,21 +22,23 @@ class MyClass {
 
 ```
 
-3. Methods:
+3. **Methods:**
 Methods are functions defined within a class and are used to perform actions or provide functionality for objects created from the class.
+
+Within class methods, 'this' is used to access instance variables and invoke other methods within the class. It allows you to refer to the current instance and perform operations specific to that instance. 
 ```
 class MyClass {
   constructor() {
     // constructor code
   }
 
-  myMethod() {
-    // method code
+  sayHello() {
+    console.log(this.property + ' World!');
   }
 }
 ```
 
-4. Static Methods:
+4. **Static Methods:**
 Static methods are methods that are called on the class itself, rather than on instances of the class. They are useful for utility functions or operations that do not require access to instance-specific data.
 ```
 class MyClass {
@@ -44,14 +50,14 @@ class MyClass {
 MyClass.staticMethod(); // calling the static method
 ```
 
-5. Using Classes:
+5. **Using Classes:**
 To create a new class, we use the **new** keyword followed by the class name and any necessary arguments for the constructor.
 ```
 const myObject = new MyClass(arg1, arg2);
 ```
 
 
-6. Inheritance:
+6. **Inheritance:**
 JavaScript classes support inheritance, allowing you to create a new class based on an existing one. The derived class inherits the properties and methods from the base class and can override or extend them.
 
 ```
@@ -61,8 +67,31 @@ class ChildClass extends ParentClass {
     // additional constructor code
   }
 
-  // additional methods
+  // Additional methods
 }
+```
+
+## More on 'this'?
+When using 'this' inside event handlers or callbacks, the context of 'this' can change. It might refer to the object that triggers the event or a different context altogether. To ensure the correct 'this' reference, you can use techniques such as arrow functions or binding.
+
+```
+class MyClass {
+  constructor() {
+    this.name = 'Mr. Quattlebaum';
+    this.handleClick = this.handleClick.bind(this);
+  }
+
+  handleClick() {
+    console.log('Hello, ' + this.name);
+  }
+
+  addEventListener() {
+    document.addEventListener('click', this.handleClick);
+  }
+}
+
+const myObject = new MyClass();
+myObject.addEventListener(); // Output: Hello, Mr. Quattlebaum
 ```
 
 
