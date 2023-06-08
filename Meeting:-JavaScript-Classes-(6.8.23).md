@@ -42,12 +42,19 @@ class MyClass {
 Static methods are methods that are called on the class itself, rather than on instances of the class. They are useful for utility functions or operations that do not require access to instance-specific data.
 ```
 class MyClass {
-  static staticMethod() {
-    // static method code
+  static square(num) {
+    return num * num;
   }
 }
 
-MyClass.staticMethod(); // calling the static method
+MyClass.square(5); // Output: 25
+```
+
+Unlike regular methods defined within a class, static methods cannot be called on instances of the class. If you try to call a static method on an instance, it will result in an error. Static methods are designed to be called directly on the class itself.
+
+```
+const myObject = new MyClass();
+myObject.staticMethod(); // Error: myObject.staticMethod is not a function
 ```
 
 5. **Using Classes:**
