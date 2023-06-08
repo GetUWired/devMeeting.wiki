@@ -125,5 +125,26 @@ const myObject = new MyClass();
 myObject.addEventListener(); // Output: Hello, Mr. Quattlebaum
 ```
 
-Prototypal Inheritance
+### Extending Built-ins
+Adding new methods or properties to the existing prototype objects of built-in JavaScript types like Array, String, Number, and Object. It allows you to augment the functionality of these types by defining custom methods that can be used on instances of these types.
+
+```
+Element.prototype.getAsElement = function (element) {
+    return getAsElement(element, this);
+}
+
+DocumentFragment.prototype.getAsElement = function (element) {
+    return getAsElement(element, this);
+}
+
+Element.prototype.getAsElementAll = function (element) {
+    return getAsElementAll(element, this);
+}
+
+// Use Case
+document.getAsElement('selector');
+```
+
+**Potential Conflicts:**
+Extending built-in prototypes globally affects all instances of the respective types throughout your codebase. There is a risk of naming conflicts with existing or future methods or properties. This can lead to unexpected behavior and compatibility issues when working with other libraries or code that might make assumptions about the built-in prototypes.
 
