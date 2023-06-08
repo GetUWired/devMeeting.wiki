@@ -1,28 +1,28 @@
 ## Getting Started
 
-1. **Syntax:**
-  The syntax for creating a JavaScript class is straightforward.
-  ```
-  class MyClass {
-    // class body
+### 1. Syntax:
+The syntax for creating a JavaScript class is straightforward.
+```
+class MyClass {
+  // class body
+}
+```
+
+### 2. Constructor:
+The constructor is a special method within a class that gets executed when a new object is created from the class blueprint. It is used to initialize object properties.
+
+Inside the constructor of a class, 'this' is used to refer to the current instance being created. It allows you to assign values to instance variables.
+```
+class MyClass {
+  constructor(param1, param2) {
+    this.property1 = param1;
+    this.property2 = param2;
   }
-  ```
+}
 
-2. **Constructor:**
-  The constructor is a special method within a class that gets executed when a new object is created from the class blueprint. It is used to initialize object properties.
+```
 
-  Inside the constructor of a class, 'this' is used to refer to the current instance being created. It allows you to assign values to instance variables.
-  ```
-  class MyClass {
-    constructor(param1, param2) {
-      this.property1 = param1;
-      this.property2 = param2;
-    }
-  }
-
-  ```
-
-3. **Methods:**
+### 3. Methods:
 Methods are functions defined within a class and are used to perform actions or provide functionality for objects created from the class.
 
 Within class methods, 'this' is used to access instance variables and invoke other methods within the class. It allows you to refer to the current instance and perform operations specific to that instance. 
@@ -38,7 +38,7 @@ class MyClass {
 }
 ```
 
-4. **Static Methods:**
+### 4. Static Methods:
 Static methods are methods that are called on the class itself, rather than on instances of the class. They are useful for utility functions or operations that do not require access to instance-specific data.
 ```
 class MyClass {
@@ -57,14 +57,14 @@ const myObject = new MyClass();
 myObject.staticMethod(); // Error: myObject.staticMethod is not a function
 ```
 
-5. **Using Classes:**
+### 5. Using Classes:
 To create a new class, we use the **new** keyword followed by the class name and any necessary arguments for the constructor.
 ```
 const myObject = new MyClass(arg1, arg2);
 ```
 
 
-6. **Inheritance:**
+### 6. Inheritance:
 JavaScript classes support inheritance, allowing you to create a new class based on an existing one. The derived class inherits the properties and methods from the base class and can override or extend them.
 
 ```
