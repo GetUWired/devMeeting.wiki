@@ -125,18 +125,5 @@ const myObject = new MyClass();
 myObject.addEventListener(); // Output: Hello, Mr. Quattlebaum
 ```
 
+Prototypal Inheritance
 
-- Methods
-  - Internal
-  - Static
-  - Prototypal Inheritance
-- 'this'
-  - in context
-  - out of context
-    - binding methods
-    - arrow functions
-- Getters & Setters
-  - Getters
-  - Setters
-- Static properties
-- Extending Classes
