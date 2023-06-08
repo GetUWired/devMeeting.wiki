@@ -7,6 +7,12 @@ JavaScript provides wrapper objects for primitive data types (string, number, bo
 **Functions:**
 They can have properties and methods, and you can assign them to variables, pass them as arguments, and return them from other functions.
 
+**Dates:**
+The Date object in JavaScript is used for working with dates and times. It provides methods for manipulating dates, formatting them, and performing various operations.
+
+**Regular Expressions:**
+Regular expressions in JavaScript are represented by objects of the RegExp class. They are used for pattern matching and manipulation of strings.
+
 **Arrays:**
 Arrays are specialized objects that hold an ordered collection of values and provide various methods for manipulating and iterating over those values.
 
@@ -14,7 +20,9 @@ Arrays are specialized objects that hold an ordered collection of values and pro
 The built-in Object type serves as the base for all other objects. Objects can be created using object literals ({}) or through the new Object() constructor. They allow you to store and organize data using key-value pairs.
 
 **Custom Objects/Classes:**
-JavaScript classes allow for the implementation of object-oriented programming (OOP) concepts in JavaScript. They provide a way to define reusable blueprints for creating objects. 
+JavaScript classes allow for the implementation of object-oriented programming (OOP) concepts in JavaScript. They provide a way to define reusable blueprints for creating objects.
+
+## Classes
 
 ### 1. Syntax:
 The syntax for creating a JavaScript class is straightforward.
