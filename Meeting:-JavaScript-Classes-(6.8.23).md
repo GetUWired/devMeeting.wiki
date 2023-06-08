@@ -148,3 +148,67 @@ document.getAsElement('selector');
 **Potential Conflicts:**
 Extending built-in prototypes globally affects all instances of the respective types throughout your codebase. There is a risk of naming conflicts with existing or future methods or properties. This can lead to unexpected behavior and compatibility issues when working with other libraries or code that might make assumptions about the built-in prototypes.
 
+
+### Example Class
+```
+import { decodeArrayString, elementNotFound } from './utilities.js';
+
+/**
+ * Dialog class with methods to open, close, and populate the content
+ *
+ * @class Dialog
+ */
+class Dialog {
+	constructor(selector) {
+		this.name = selector;
+		this.element = document.querySelector(`.${selector}`);
+		this.closeSelector = '[data-close="true"]';
+		this.closeButtons = this.element.querySelectorAll(this.closeSelector);
+	}
+
+	open() {
+		this.element.showModal();
+	}
+
+	close() {
+		this.element.close();
+	}
+
+	closeListener() {
+		const myDialog = this.element;
+		myDialog.addEventListener('click', (event) => {
+			if (event.target.dataset.closed || event.target.dataset.close) {
+				if (event.target.dataset.staticclose) event.preventDefault();
+				this.clearContent();
+				this.hideDialog();
+			}
+		});
+	}
+
+	clearContent() {
+		this.element.innerHTML = '';
+	}
+
+	insertContent(theContent) {
+		this.element.innerHTML = theContent;
+	}
+}
+
+function initDialog(dialogClass) {
+	const dialogEl = new Dialog(dialogClass);
+	const openButtons = document.querySelectorAll(`[data-dialog="${dialogClass}"]`);
+
+	openButtons.forEach((openButton) => {
+		openButton.addEventListener('click', (e) => {
+			dialogEl.open();
+			dialogEl.closeListener();
+		});
+	});
+
+	return dialogEl;
+}
+
+export { initDialog, initCallFormDialog };
+```
+
+
