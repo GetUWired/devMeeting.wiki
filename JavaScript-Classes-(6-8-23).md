@@ -1,9 +1,10 @@
 1. Syntax:
 The syntax for creating a JavaScript class is straightforward.
-`class MyClass {
+```
+class MyClass {
   // class body
 }
-`
+```
 
 2. Constructor:
 The constructor is a special method within a class that gets executed when a new object is created from the class blueprint. It is used to initialize object properties.
